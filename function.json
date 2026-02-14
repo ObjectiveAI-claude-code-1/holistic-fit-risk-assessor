@@ -1,6 +1,6 @@
 {
   "type": "scalar.function",
-  "description": "Holistic assessment of contextual fit, risk, and fatal flaws for a candidate item within a given context. Evaluates multiple dimensions including contextual appropriateness, adoption risk, maintenance risk, lock-in risk, security risk, scaling risk, licensing, ecosystem health, maturity, and team/organizational alignment. Most critically, detects fatal flaws (hard incompatibilities, regulatory non-compliance, unmet performance requirements, abandoned projects, critical vulnerabilities, license incompatibility) and applies aggressive penalties if any fatal flaw is detected. Returns a single score from 0 (poor fit, fatal flaws, or high risk) to 1 (excellent contextual fit, manageable risks, no fatal flaws).",
+  "description": "Evaluates contextual fit, risk, and fatal flaws for a candidate item. Detects hard incompatibilities, regulatory non-compliance, unmet performance requirements, abandoned projects, critical vulnerabilities, and license incompatibility. Returns a score from 0 (poor fit/fatal flaws/high risk) to 1 (excellent fit/manageable risks/no flaws).",
   "input_schema": {
     "type": "object",
     "properties": {
